@@ -1,0 +1,41 @@
+# === Project Folders to Ignore ===
+# Private student supervision & admin docs
+01_admin/
+
+# All data (raw & processed) — remove or comment out this line when ready to publish
+02_data/
+
+# Knitted publication outputs only (keeps .qmd, .bib, and .csl in 04_publications/01_src/ tracked)
+04_publications/02_rendered/
+
+# === Microsoft Office / LibreOffice Temp & Lock Files ===
+~$*
+.~lock.*#
+*.tmp
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# === R ===
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# === Quarto / RMarkdown Build Artifacts (does NOT ignore .qmd files) ===
+/.quarto/
+*_cache/
+*_files/
+
+# === Secrets & API Keys (e.g., Google Maps API) ===
+.env
+*.key
+
+# === OS Junk ===
+.DS_Store
+Thumbs.db
+desktop.ini
